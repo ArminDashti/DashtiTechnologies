@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="WeGent">
+  <defs>
+    <linearGradient id="wg-sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C6BDB"/>
+      <stop offset="1" stop-color="#68C9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#wg-sky)"/>
+  <circle cx="82" cy="48" r="22" fill="#FFD76A"/>
+  <g fill="#FFFFFF">
+    <circle cx="49" cy="79" r="22"/>
+    <circle cx="72" cy="68" r="27"/>
+    <circle cx="93" cy="82" r="18"/>
+    <rect x="45" y="72" width="50" height="28" rx="14"/>
+  </g>
+</svg>

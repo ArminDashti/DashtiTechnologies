@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AIPedia">
+  <rect width="128" height="128" rx="30" fill="#F4F1E8"/>
+  <text x="61" y="83" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-3" fill="#101416">AI</text>
+  <circle cx="103" cy="36" r="7" fill="#C9A4FF"/>
+</svg>
