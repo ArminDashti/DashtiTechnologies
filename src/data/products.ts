@@ -24,6 +24,7 @@ export interface Product {
   description: string;
   highlights: string[];
   stack: string[];
+  site: string;
   repo: string;
 }
 
@@ -58,6 +59,7 @@ export const products: Product[] = [
       'English and Persian interface with admin-managed users and permissions',
     ],
     stack: ['Django', 'React', 'OpenCode', 'Server-Sent Events', 'Docker'],
+    site: 'https://helix.dashtitech.ir',
     repo: 'https://github.com/ArminDashti/Helix',
   },
   {
@@ -83,6 +85,7 @@ export const products: Product[] = [
       'Multi-user access with passkeys and account controls',
     ],
     stack: ['React', 'Node.js', 'MongoDB', 'Meilisearch', 'Docker'],
+    site: 'https://verso.dashtitech.ir',
     repo: 'https://github.com/ArminDashti/Verso',
   },
   {
@@ -108,6 +111,7 @@ export const products: Product[] = [
       'OpenRouter model selection managed from a clean settings screen',
     ],
     stack: ['Go', 'Vue 3', 'SQLite', 'OpenRouter', 'PWA'],
+    site: 'https://lexmora.dashtitech.ir',
     repo: 'https://github.com/ArminDashti/Lexmora',
   },
   {
@@ -133,6 +137,7 @@ export const products: Product[] = [
       'Dark+ and light themes, with no login required',
     ],
     stack: ['FastAPI', 'React', 'Leaflet', 'SQLite', 'Open-Meteo'],
+    site: 'https://wegent.dashtitech.ir',
     repo: 'https://github.com/ArminDashti/WeGent',
   },
   {
@@ -158,6 +163,7 @@ export const products: Product[] = [
       'One auto-restarting Windows service; all data stays local',
     ],
     stack: ['Rust', 'React', 'SQLite', 'Tauri', 'WebSocket'],
+    site: 'https://alamut.dashtitech.ir',
     repo: 'https://github.com/ArminDashti/Alamut',
   },
   {
@@ -183,6 +189,7 @@ export const products: Product[] = [
       'Go API and SQLite backend that are simple to self-host',
     ],
     stack: ['Go', 'Vue 3', 'SQLite', 'Tailwind CSS'],
+    site: 'https://aipedia.dashtitech.ir',
     repo: 'https://github.com/ArminDashti/AIPedia',
   },
   {
@@ -208,6 +215,7 @@ export const products: Product[] = [
       'English, Chinese, and Persian interface in Chrome and Edge',
     ],
     stack: ['WXT', 'React', 'TypeScript', 'Chrome MV3', 'Tailwind CSS'],
+    site: 'https://huginn.dashtitech.ir',
     repo: 'https://github.com/ArminDashti/HuginnExtension',
   },
 ];

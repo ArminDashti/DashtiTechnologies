@@ -1,16 +1,16 @@
 import type { CSSProperties } from 'react';
 import type { Product } from '../data/products';
 import { asset } from '../lib/asset';
+import { productHref } from '../lib/router';
 import { BrandMark } from './BrandMark';
 
 const ORBIT_RADIUS = 43.5;
 
 interface HeroOrbitProps {
   products: Product[];
-  onSelect: (product: Product) => void;
 }
 
-export function HeroOrbit({ products, onSelect }: HeroOrbitProps) {
+export function HeroOrbit({ products }: HeroOrbitProps) {
   return (
     <div className="orbit" aria-label="Product constellation">
       <div className="orbit-glow" aria-hidden="true" />
@@ -43,19 +43,18 @@ export function HeroOrbit({ products, onSelect }: HeroOrbitProps) {
             style={itemStyle}
             key={product.id}
           >
-            <button
-              type="button"
+            <a
               className="orbit-button"
+              href={productHref(product.id)}
               style={{ animationDelay: `${index * -0.7}s` }}
-              onClick={() => onSelect(product)}
-              aria-label={`View ${product.name} details`}
+              aria-label={`Open ${product.name} page`}
             >
               <img src={asset(product.logo)} alt="" draggable={false} />
               <span className="orbit-tooltip">
                 {product.name}
                 <em>{product.category}</em>
               </span>
-            </button>
+            </a>
           </div>
         );
       })}

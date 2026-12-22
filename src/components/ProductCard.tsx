@@ -77,17 +77,17 @@ export function ProductCard({ product, onOpen }: ProductCardProps) {
       <footer className="card-foot">
         <span className="card-tagline">{product.tagline}</span>
         <div className="card-actions">
-          <button
-            type="button"
+          <a
             className="card-explore"
-            onClick={(event) => {
-              event.stopPropagation();
-              handleOpen();
-            }}
+            href={product.site}
+            target="_blank"
+            rel="noreferrer noopener"
+            aria-label={`Visit ${product.name} at ${product.site}`}
+            onClick={handleLinkClick}
           >
-            Explore
+            Visit
             <ArrowUpRight size={14} />
-          </button>
+          </a>
           <a
             className="card-github"
             href={product.repo}

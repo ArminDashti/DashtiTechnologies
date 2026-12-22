@@ -10,10 +10,21 @@ export function BrandMark({ size = 36 }: { size?: number }) {
     >
       <rect width="64" height="64" rx="18" fill="#D9FF66" />
       <path
-        d="M17 15h14.5C41.8 15 49 21.4 49 32s-7.2 17-17.5 17H17V15Zm9 8.2v17.6h5.1c5.3 0 8.4-3.1 8.4-8.8s-3.1-8.8-8.4-8.8H26Z"
-        fill="#08090A"
+        d="M22 17v30"
+        fill="none"
+        stroke="#08090A"
+        strokeWidth="9"
+        strokeLinecap="round"
       />
-      <circle cx="47" cy="17" r="4" fill="#08090A" />
+      <path
+        d="M29 17h3.5C43.5 17 50 22.8 50 32s-6.5 15-17.5 15H29"
+        fill="none"
+        stroke="#08090A"
+        strokeWidth="9"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      />
+      <circle cx="38.5" cy="32" r="3.6" fill="#D9FF66" />
     </svg>
   );
 }
